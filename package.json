@@ -3,7 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://zahir-code.github.io/ai-app-creator-portfolio/",
+  "homepage": "https://zahir05-code.github.io/ai-app-creator-portfolio/",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
